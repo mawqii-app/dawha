@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' https://api.openai.com https://generativelanguage.googleapis.com https://openrouter.ai https://api.groq.com https://api.mistral.ai; media-src 'self' https://everyayah.com; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none';">
+<title>دوحة — عالم طفلك</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192">
+<meta name="theme-color" content="#1f5c4b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="دوحة">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="دوحة">
+<meta name="description" content="تطبيق أطفال من ٢ لـ١٠: ألعاب تعليمية، حكايات قبل النوم، قرآن من مصحف موثّق، رعاية وتغذية بمصادر رسمية، ومتجر هدايا. مجاني، بلا إعلانات، وكله على جهازك.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app" class="app">
+  <header id="topbar" class="topbar"></header>
+  <main id="view" class="view" tabindex="-1"></main>
+  <nav id="tabbar" class="tabbar" aria-label="الأقسام"></nav>
+</div>
+<div id="sheet" class="sheet" hidden></div>
+<div id="toast" class="toast" hidden></div>
+<script src="data/data.js"></script>
+<script src="app.js"></script>
+<script src="home-tools.js"></script>
+<script src="games.js"></script>
+<script src="stories.js"></script>
+<script src="quran.js"></script>
+<script src="mawqii-data.js"></script>
+<script src="mawqii-import.js"></script>
+<script src="mawqii-presets.js"></script>
+<script src="data-bridge.js"></script>
+<script src="boot.js"></script>
+</body>
+</html>

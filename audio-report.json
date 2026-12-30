@@ -1,0 +1,13 @@
+{
+ "ayahFilesChecked": 571,
+ "ayahFilesPresent": 571,
+ "ayahFilesMissing": 0,
+ "boundaryChecks": 38,
+ "boundaryFilesAbsentAsExpected": 38,
+ "boundaryUnexpectedlyPresent": 0,
+ "minFileBytes": 23532,
+ "maxFileBytes": 682551,
+ "note": "الفحص: HEAD لكل آية (٥٧١) + HEAD لملف الآية اللي بعد الأخيرة في كل سورة (٣٨). الغياب المتوقع = ٣٨، والمفاجئ = ٠. يعني ترقيم الملفات مطابق لعدد آيات كل سورة.",
+ "reciter": "مشاري راشد العفاسي — رواية حفص",
+ "host": "everyayah.com"
+}

@@ -1,0 +1,474 @@
+{
+ "checked": "2026-12-30",
+ "note": "الأسعار المعلنة على صفحات المتاجر يوم ٣٠ ديسمبر ٢٠٢٦، قبل الشحن. الأسعار بتتغير، واللينك بيفتح القطعة نفسها عشان تتأكد قبل الشراء.",
+ "stores": {
+  "noon": {
+   "name": "نون مصر",
+   "kind": "كبير"
+  },
+  "amazon": {
+   "name": "أمازون مصر",
+   "kind": "كبير"
+  },
+  "jumia": {
+   "name": "جوميا",
+   "kind": "كبير"
+  },
+  "kiddil": {
+   "name": "كيدل — متجر مصري مستقل",
+   "kind": "مستقل"
+  },
+  "canyoon": {
+   "name": "كانيون — متجر مصري مستقل",
+   "kind": "مستقل"
+  },
+  "esraa": {
+   "name": "الإسراء مول — متجر مصري مستقل",
+   "kind": "مستقل"
+  }
+ },
+ "items": [
+  {
+   "id": "p1",
+   "name": "لوحة عدّ خشبية ٦ في ١ — أرقام وأشكال وصيد",
+   "ages": [
+    3,
+    5
+   ],
+   "skill": "logic",
+   "price": 399,
+   "store": "kiddil",
+   "url": "https://kiddil.com/ar/products/6-in-1-wooden-learning-board-numbers-shapes-fishing",
+   "gift": true
+  },
+  {
+   "id": "p2",
+   "name": "بلوكات أنماط خشبية ١٥٥ قطعة مع كروت تصميم",
+   "ages": [
+    3,
+    6
+   ],
+   "skill": "logic",
+   "price": 474,
+   "store": "kiddil",
+   "url": "https://kiddil.com/ar/products/pattern-blocks-155-pieces",
+   "gift": true
+  },
+  {
+   "id": "p3",
+   "name": "لعبة مطابقة الخرز والأرقام والألوان ١–١٠",
+   "ages": [
+    3,
+    8
+   ],
+   "skill": "motor",
+   "price": 499,
+   "store": "kiddil",
+   "url": "https://kiddil.com/ar/products/bead-tweezer-sorting-set-tubes-beads-and-pattern-cards",
+   "gift": true
+  },
+  {
+   "id": "p4",
+   "name": "جهاز كروت ناطق — اسحب الكارت واسمع الكلمة",
+   "ages": [
+    3,
+    5
+   ],
+   "skill": "lang",
+   "price": 354,
+   "store": "kiddil",
+   "url": "https://kiddil.com/ar/products/talking-flash-card-reader",
+   "gift": true
+  },
+  {
+   "id": "p5",
+   "name": "لعبة بناء المسارات — تحدي منطق",
+   "ages": [
+    8,
+    10
+   ],
+   "skill": "logic",
+   "price": 529,
+   "store": "kiddil",
+   "url": "https://kiddil.com/ar/products/path-building-logic-puzzle-board-game-ages-8-10",
+   "gift": true
+  },
+  {
+   "id": "p6",
+   "name": "ميكروسكوب أطفال ٨٠×–٢٠٠×",
+   "ages": [
+    6,
+    8
+   ],
+   "skill": "logic",
+   "price": 750,
+   "store": "kiddil",
+   "url": "https://kiddil.com/products/children-s-microscope",
+   "gift": true
+  },
+  {
+   "id": "p7",
+   "name": "ساعة تعليمية مع كروت الروتين اليومي",
+   "ages": [
+    3,
+    8
+   ],
+   "skill": "focus",
+   "price": 304,
+   "store": "kiddil",
+   "url": "https://kiddil.com/ar/products/learning-clock-with-daily-routine-cards",
+   "gift": true
+  },
+  {
+   "id": "p8",
+   "name": "كرات حسية بملامس مختلفة",
+   "ages": [
+    2,
+    3
+   ],
+   "skill": "motor",
+   "price": 284,
+   "store": "kiddil",
+   "url": "https://kiddil.com/ar/products/baby-squeeze-balls-sensory-set",
+   "gift": true
+  },
+  {
+   "id": "p9",
+   "name": "ورشة بناء التروس — ٨٥ قطعة بتلف مع بعض",
+   "ages": [
+    3,
+    5
+   ],
+   "skill": "logic",
+   "price": 439,
+   "store": "kiddil",
+   "url": "https://kiddil.com/ar/products/gear-building-workshop-85-pieces-that-turn-together",
+   "gift": true
+  },
+  {
+   "id": "p10",
+   "name": "لوحة تعليم الضرب والقسمة",
+   "ages": [
+    6,
+    10
+   ],
+   "skill": "logic",
+   "price": 735,
+   "store": "kiddil",
+   "url": "https://kiddil.com/ar/products/multiplication-division-board",
+   "gift": false
+  },
+  {
+   "id": "p11",
+   "name": "لوحة أنشطة الروتين اليومي",
+   "ages": [
+    2,
+    5
+   ],
+   "skill": "social",
+   "price": 630,
+   "store": "kiddil",
+   "url": "https://kiddil.com/ar/products/living-training-board",
+   "gift": true
+  },
+  {
+   "id": "p12",
+   "name": "لعبة تفكيك وتركيب الأعداد",
+   "ages": [
+    5,
+    8
+   ],
+   "skill": "logic",
+   "price": 405,
+   "store": "kiddil",
+   "url": "https://kiddil.com/ar/products/number-decomposition-game",
+   "gift": true
+  },
+  {
+   "id": "p13",
+   "name": "مكعبات خشبية ٤٨ قطعة",
+   "ages": [
+    3,
+    6
+   ],
+   "skill": "motor",
+   "price": 175,
+   "store": "noon",
+   "url": "https://www.noon.com/egypt-ar/48pcs-wood-block-games-building-blocks/N51471889A/p/",
+   "gift": true
+  },
+  {
+   "id": "p14",
+   "name": "مكعبات برج خشبية ٥٤ قطعة",
+   "ages": [
+    4,
+    7
+   ],
+   "skill": "motor",
+   "price": 170,
+   "store": "noon",
+   "url": "https://www.noon.com/egypt-ar/54pcs-wooden-tower-hardwood-building-blocks-toy/N51471891A/p/",
+   "gift": true
+  },
+  {
+   "id": "p15",
+   "name": "LEGO DUPLO صندوق المكعبات الفاخر 10914",
+   "ages": [
+    2,
+    4
+   ],
+   "skill": "motor",
+   "price": 3939,
+   "store": "amazon",
+   "url": "https://www.amazon.eg/dp/B07WLMV14S",
+   "gift": true
+  },
+  {
+   "id": "p16",
+   "name": "بازل حروف عربية خشبي — شكل جرار",
+   "ages": [
+    3,
+    6
+   ],
+   "skill": "lang",
+   "price": 149,
+   "store": "jumia",
+   "url": "https://www.jumia.com.eg/ar/generic-wooden-arabic-letter-puzzle-tractor-shape-135300975.html",
+   "gift": true
+  },
+  {
+   "id": "p17",
+   "name": "بازل حروف عربية خشبي ٥٦ قطعة",
+   "ages": [
+    3,
+    6
+   ],
+   "skill": "lang",
+   "price": 170,
+   "store": "jumia",
+   "url": "https://www.jumia.com.eg/generic-arabic-alphabet-wooden-puzzle-educational-learning-toy-56-pieces-ages-3-15x10-cm-134259976.html",
+   "gift": true
+  },
+  {
+   "id": "p18",
+   "name": "طقم صلصال ١٢ لون مع أدوات تشكيل",
+   "ages": [
+    3,
+    8
+   ],
+   "skill": "motor",
+   "price": 103,
+   "store": "noon",
+   "url": "https://www.noon.com/egypt-ar/belal-smart-craft-modeling-clay-set-for-kids-12-vibrant-colors-with-rolling-pin-shape-cutters-165g-safe-non-toxic/Z2F531A069D239202988FZ/p/",
+   "gift": true
+  },
+  {
+   "id": "p19",
+   "name": "خرز خيط حروف — Joy & Learn",
+   "ages": [
+    3,
+    7
+   ],
+   "skill": "motor",
+   "price": 185,
+   "store": "noon",
+   "url": "https://www.noon.com/egypt-ar/joy-learn-alphabet-lacing-beads/ZC840CF5A09592D698884Z/p/",
+   "gift": true
+  },
+  {
+   "id": "p20",
+   "name": "عدّاد خشبي تعليمي (أباكوس)",
+   "ages": [
+    4,
+    8
+   ],
+   "skill": "logic",
+   "price": 105,
+   "store": "jumia",
+   "url": "https://www.jumia.com.eg/ar/generic-colorful-educational-wooden-abacus-for-kids-a-toy-for-counting-math-and-skill-development-135441308.html",
+   "gift": true
+  },
+  {
+   "id": "p21",
+   "name": "لعبة كروت مطابقة — ٥٥ كارت",
+   "ages": [
+    3,
+    7
+   ],
+   "skill": "focus",
+   "price": 105,
+   "store": "amazon",
+   "url": "https://www.amazon.eg/dp/B0DL4BTC21",
+   "gift": true
+  },
+  {
+   "id": "p22",
+   "name": "مقص أطفال آمن بمقبض مريح",
+   "ages": [
+    3,
+    7
+   ],
+   "skill": "motor",
+   "price": 100,
+   "store": "jumia",
+   "url": "https://www.jumia.com.eg/generic-kids-safety-scissors-stainless-steel-blade-soft-grip-handle-school-scissors-for-kids-134415994.html",
+   "gift": false
+  },
+  {
+   "id": "p23",
+   "name": "بلاطات مغناطيسية للبناء ٧٣ قطعة",
+   "ages": [
+    3,
+    8
+   ],
+   "skill": "logic",
+   "price": 510,
+   "store": "jumia",
+   "url": "https://www.jumia.com.eg/ar/generic-magnetic-tiles-building-kit-73-pcs-magnetic-tiles-for-kids-toddlers-magnetic-toys-educational-blocks-for-boys-girls-age-3-years-old-birthday-gifts-135487194.html",
+   "gift": true
+  },
+  {
+   "id": "p24",
+   "name": "طقم تجارب علمية ١٤ في ١ (كيمياء وفيزياء)",
+   "ages": [
+    8,
+    10
+   ],
+   "skill": "logic",
+   "price": 395,
+   "store": "noon",
+   "url": "https://www.noon.com/egypt-ar/14-in-1-science-experiment-kit-for-kids-stem-educational-chemistry-physics-lab-toys-fun-learning-experiments-for-boys-girls-ages-8-14/Z6F86D89F9CBD50E186F9Z/p/",
+   "gift": true
+  },
+  {
+   "id": "p25",
+   "name": "جهاز تعليم القرآن والأذكار للأطفال",
+   "ages": [
+    3,
+    8
+   ],
+   "skill": "lang",
+   "price": 275,
+   "store": "jumia",
+   "url": "https://www.jumia.com.eg/ar/generic-interactive-device-for-teaching-the-holy-quran-and-supplications-to-children-an-educational-audio-toy.-135160937.html",
+   "gift": true
+  },
+  {
+   "id": "p26",
+   "name": "لوحة تعلّم إسلامي تفاعلية",
+   "ages": [
+    3,
+    8
+   ],
+   "skill": "lang",
+   "price": 238,
+   "store": "jumia",
+   "url": "https://www.jumia.com.eg/ar/generic-islamic-educational-tablet-learning-board-for-kids-123257337.html",
+   "gift": true
+  },
+  {
+   "id": "p27",
+   "name": "١٠ قصص أطفال عربية بقيم",
+   "ages": [
+    3,
+    8
+   ],
+   "skill": "lang",
+   "price": 85,
+   "store": "jumia",
+   "url": "https://www.jumia.com.eg/ar/generic-of-10-arabic-childrens-stories-with-moral-lessons-22758704.html",
+   "gift": true
+  },
+  {
+   "id": "p28",
+   "name": "رمل حركي ٤٥٠ جم مع قوالب حيوانات",
+   "ages": [
+    3,
+    8
+   ],
+   "skill": "motor",
+   "price": 350,
+   "store": "jumia",
+   "url": "https://www.jumia.com.eg/generic-kinetic-sand-set-with-animal-molds-450-grams-135242951.html",
+   "gift": true
+  },
+  {
+   "id": "p29",
+   "name": "ميزان رياضيات تعليمي للأرقام والأشكال",
+   "ages": [
+    3,
+    7
+   ],
+   "skill": "logic",
+   "price": 375,
+   "store": "jumia",
+   "url": "https://www.jumia.com.eg/ar/generic-kids-educational-math-balance-scale-number-and-shape-balancing-game-ages-3-135470030.html",
+   "gift": true
+  },
+  {
+   "id": "p30",
+   "name": "LEGO Classic صندوق كبير 10698 — ٧٩٠ قطعة",
+   "ages": [
+    4,
+    10
+   ],
+   "skill": "logic",
+   "price": 2199,
+   "store": "amazon",
+   "url": "https://www.amazon.eg/-/en/LEGO-Creative-10698-Colourful-Baseplates/dp/B00PY3EYQO",
+   "gift": true
+  },
+  {
+   "id": "p31",
+   "name": "مجموعة دائرة كهربائية بسيطة (١٠ قطع)",
+   "ages": [
+    8,
+    10
+   ],
+   "skill": "logic",
+   "price": 250,
+   "store": "amazon",
+   "url": "https://www.amazon.eg/dp/B0HLG2P3Z2",
+   "gift": true
+  },
+  {
+   "id": "p32",
+   "name": "بازل حيوانات خشبي بارز",
+   "ages": [
+    2,
+    5
+   ],
+   "skill": "logic",
+   "price": 124,
+   "store": "noon",
+   "url": "https://www.noon.com/egypt-ar/wooden-wild-animals-puzzle-board-educational-montessori-learning-toy-3d-chunky-jungle-wildlife-shapes-preschool-early-development-gift-for-toddlers-kids-boys-and-girls-age-3-years-and-up/Z8CAD294CB58B12FDAF68Z/p/",
+   "gift": true
+  },
+  {
+   "id": "p33",
+   "name": "لوحة تعليمية خشبية مونتيسوري ٦ في ١",
+   "ages": [
+    3,
+    5
+   ],
+   "skill": "motor",
+   "price": 499,
+   "store": "canyoon",
+   "url": "https://canyoon.com/p/%D9%84%D9%88%D8%AD%D8%A9-%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D8%AE%D8%B4%D8%A8%D9%8A%D8%A9-%D9%85%D9%86%D8%AA%D9%8A%D8%B3%D9%88%D8%B1%D9%8A-6",
+   "gift": true
+  },
+  {
+   "id": "p34",
+   "name": "مجموعة مونتيسوري تعليمية خشبية",
+   "ages": [
+    3,
+    6
+   ],
+   "skill": "logic",
+   "price": 250,
+   "store": "esraa",
+   "url": "https://alesraamall.com/product/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d9%85%d9%88%d9%86%d8%aa%d9%8a%d8%b3%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%aa%d8%b9%d9%84%d9%8a%d9%85%d9%8a%d8%a9-%d8%a7%d9%84%d8%ae%d8%b4%d8%a8%d9%8a%d8%a9",
+   "gift": true
+  }
+ ]
+}
