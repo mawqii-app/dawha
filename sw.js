@@ -1,5 +1,5 @@
 /* دوحة — service worker: التطبيق يشتغل أوفلاين بعد أول فتحة */
-var VERSION = 'dawha-v1.2.0-pol';
+var VERSION = 'dawha-v1.3.0-pol2';
 var SHELL = [
   './', 'index.html', 'styles.css', 'policy.js', 'policy.css', 'app.js', 'home-tools.js', 'games.js', 'stories.js', 'quran.js', 'mawqii-data.js', 'mawqii-import.js', 'mawqii-presets.js', 'data-bridge.js', 'boot.js',
   'manifest.webmanifest', 'data/data.js', 'data/skills.json', 'data/activities.json', 'data/store.json', 'data/quran.json', 'data/quran-qpc.json',
