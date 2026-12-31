@@ -1,7 +1,7 @@
 /* دوحة — service worker: التطبيق يشتغل أوفلاين بعد أول فتحة */
-var VERSION = 'dawha-v1.2.0';
+var VERSION = 'dawha-v1.2.0-pol';
 var SHELL = [
-  './', 'index.html', 'styles.css', 'app.js', 'home-tools.js', 'games.js', 'stories.js', 'quran.js', 'mawqii-data.js', 'mawqii-import.js', 'mawqii-presets.js', 'data-bridge.js', 'boot.js',
+  './', 'index.html', 'styles.css', 'policy.js', 'policy.css', 'app.js', 'home-tools.js', 'games.js', 'stories.js', 'quran.js', 'mawqii-data.js', 'mawqii-import.js', 'mawqii-presets.js', 'data-bridge.js', 'boot.js',
   'manifest.webmanifest', 'data/data.js', 'data/skills.json', 'data/activities.json', 'data/store.json', 'data/quran.json', 'data/quran-qpc.json',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'
 ];
